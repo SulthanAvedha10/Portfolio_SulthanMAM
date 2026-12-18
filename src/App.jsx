@@ -23,13 +23,20 @@ import {
   Layers,
   ShieldCheck,
   Calendar,
+<<<<<<< HEAD
   Github,
+=======
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
 } from 'lucide-react';
 
 const PROFILE = {
   name: 'Sulthan Muhammad Avedha Maheswara',
   shortName: 'Sulthan Avedha',
+<<<<<<< HEAD
   role: 'Information Systems Student | IT Business, Data Management & Full-Stack Dev',
+=======
+  role: 'Information Systems Student | IT Business & Data Management',
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
   university: 'Telkom University Jakarta',
   major: 'S1 Sistem Informasi — Fakultas Teknik Industri',
   gpa: '3.71',
@@ -37,13 +44,19 @@ const PROFILE = {
   location: 'Jakarta Pusat, Indonesia',
   email: 'sulthan.avedha@gmail.com',
   phone: '+62 822 4651 7711',
+<<<<<<< HEAD
   github: 'https://github.com/SulthanAvedha10',
   summary:
     'Mahasiswa Telkom University Jakarta jurusan Sistem Informasi dengan IPK 3.71 yang memiliki ketertarikan tinggi pada bidang IT Business, Data Management, dan Full-Stack Web Development. Saat ini menjalani Virtual Internship di Telkomsel dan berpengalaman sebagai Laboratory Assistant serta Freelance Full-Stack Developer. Mampu menjembatani kebutuhan teknis operasional dengan strategi bisnis untuk menciptakan solusi digital yang efisien, skalabel, dan bernilai tambah.',
+=======
+  summary:
+    'Mahasiswa Telkom University Jakarta jurusan Sistem Informasi dengan IPK 3.71 yang memiliki ketertarikan tinggi pada bidang IT Business dan Data Management. Saat ini menjalani Virtual Internship di Telkomsel dan berpengalaman sebagai Laboratory Assistant. Mampu menjembatani kebutuhan teknis operasional dengan strategi bisnis untuk menciptakan solusi digital yang efisien, skalabel, dan bernilai tambah.',
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
 };
 
 const EXPERIENCES = [
   {
+<<<<<<< HEAD
     id: 'freelance-rentsaja',
     title: 'Freelance Full-Stack Developer — RentSaja Marketplace',
     organization: 'RentSaja (Peer-to-Peer Rental Marketplace)',
@@ -62,6 +75,8 @@ const EXPERIENCES = [
     tags: ['React', 'Vite', 'Tailwind CSS', 'Node.js', 'MySQL', 'RBAC', 'Vercel'],
   },
   {
+=======
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
     id: 'telkomsel-intern',
     title: 'Virtual Internship - Data Management',
     organization: 'Telkomsel',
@@ -198,6 +213,7 @@ const ACTIVITIES = [
 
 const SKILLS = {
   tools: [
+<<<<<<< HEAD
     'React',
     'Vite',
     'Tailwind CSS',
@@ -214,6 +230,19 @@ const SKILLS = {
   ],
   interests: [
     'Full-Stack Developer',
+=======
+    'Laravel',
+    'Python',
+    'JavaScript',
+    'MySQL',
+    'Power BI',
+    'Visual Paradigm',
+    'Microsoft Office Suite',
+    'Node.js',
+    'Figma',
+  ],
+  interests: [
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
     'Business Analyst',
     'Data Analyst',
     'Business Development',
@@ -236,7 +265,11 @@ const SKILLS = {
   ],
 };
 
+<<<<<<< HEAD
 const FILTERS = ['Semua', 'Web & Tech', 'Data & Bisnis', 'Asisten Lab'];
+=======
+const FILTERS = ['Semua', 'Data & Bisnis', 'Web & Tech', 'Asisten Lab'];
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
 
 export default function App() {
   const [darkMode, setDarkMode] = useState(true);
@@ -267,7 +300,11 @@ export default function App() {
 
   const navLinks = [
     { href: '#tentang', label: 'Tentang' },
+<<<<<<< HEAD
     { href: '#pengalaman', label: 'Pengalaman & Proyek' },
+=======
+    { href: '#pengalaman', label: 'Pengalaman' },
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
     { href: '#prestasi', label: 'Prestasi' },
     { href: '#keahlian', label: 'Keahlian' },
     { href: '#kontak', label: 'Kontak' },
@@ -306,6 +343,7 @@ export default function App() {
           </nav>
 
           <div className="flex items-center gap-2">
+<<<<<<< HEAD
             <a
               href={PROFILE.github}
               target="_blank"
@@ -316,6 +354,8 @@ export default function App() {
               <Github className="h-4 w-4" />
             </a>
 
+=======
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
             <button
               onClick={() => setDarkMode((prev) => !prev)}
               aria-label="Ganti tema"
@@ -366,7 +406,11 @@ export default function App() {
               <div className="lg:col-span-7">
                 <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
                   <Sparkles className="h-3.5 w-3.5" />
+<<<<<<< HEAD
                   <span>Telkomsel Data Intern • Freelance Full-Stack Dev • IPK {PROFILE.gpa}</span>
+=======
+                  <span>Telkomsel Data Management Intern • IPK {PROFILE.gpa}</span>
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
                 </div>
 
                 <h1 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-tight dark:text-white">
@@ -386,7 +430,11 @@ export default function App() {
                     href="#pengalaman"
                     className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-500"
                   >
+<<<<<<< HEAD
                     <span>Lihat Proyek & Pengalaman</span>
+=======
+                    <span>Lihat Pengalaman</span>
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
                     <ChevronRight className="h-4 w-4" />
                   </a>
 
@@ -421,6 +469,7 @@ export default function App() {
 
                   <div className="mt-5 grid gap-4">
                     <div className="flex items-start gap-3.5 rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
+<<<<<<< HEAD
                       <div className="rounded-xl bg-amber-500/15 p-2.5 text-amber-600 dark:text-amber-400">
                         <Code2 className="h-5 w-5" />
                       </div>
@@ -433,6 +482,8 @@ export default function App() {
                     </div>
 
                     <div className="flex items-start gap-3.5 rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
+=======
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
                       <div className="rounded-xl bg-emerald-500/15 p-2.5 text-emerald-600 dark:text-emerald-400">
                         <Database className="h-5 w-5" />
                       </div>
@@ -455,6 +506,21 @@ export default function App() {
                         </p>
                       </div>
                     </div>
+<<<<<<< HEAD
+=======
+
+                    <div className="flex items-start gap-3.5 rounded-2xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
+                      <div className="rounded-xl bg-amber-500/15 p-2.5 text-amber-600 dark:text-amber-400">
+                        <Code2 className="h-5 w-5" />
+                      </div>
+                      <div>
+                        <h3 className="text-sm font-bold">Web Development & QA</h3>
+                        <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+                          Pengembangan aplikasi web (Laravel, Node.js), desain UI/UX Figma, testing, dan deployment.
+                        </p>
+                      </div>
+                    </div>
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
                   </div>
                 </div>
               </div>
@@ -536,7 +602,11 @@ export default function App() {
                   Rekam Jejak
                 </span>
                 <h2 className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">
+<<<<<<< HEAD
                   Pengalaman Kerja & Proyek Unggulan
+=======
+                  Pengalaman Kerja & Proyek
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
                 </h2>
               </div>
 
@@ -563,6 +633,7 @@ export default function App() {
                 <article
                   key={exp.id}
                   onClick={() => setSelectedItem({ type: 'Pengalaman', ...exp })}
+<<<<<<< HEAD
                   className={`group cursor-pointer rounded-2xl border p-6 transition hover:-translate-y-0.5 hover:shadow-lg dark:bg-slate-900 ${
                     exp.badge === 'Featured Project'
                       ? 'border-emerald-500/50 bg-gradient-to-br from-emerald-500/5 via-white to-white hover:border-emerald-500 dark:from-emerald-500/10 dark:via-slate-900 dark:to-slate-900'
@@ -578,6 +649,13 @@ export default function App() {
                       }`}
                     >
                       <Briefcase className="h-3.5 w-3.5" />
+=======
+                  className="group cursor-pointer rounded-2xl border border-slate-200 bg-white p-6 transition hover:-translate-y-0.5 hover:border-emerald-500/50 hover:shadow-lg hover:shadow-emerald-500/5 dark:border-slate-800 dark:bg-slate-900"
+                >
+                  <div className="flex items-start justify-between gap-3">
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                      <Briefcase className="h-3.5 w-3.5 text-emerald-500" />
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
                       {exp.badge}
                     </span>
                     <span className="text-xs text-slate-500 dark:text-slate-400">{exp.period}</span>
@@ -604,6 +682,7 @@ export default function App() {
                     ))}
                   </div>
 
+<<<<<<< HEAD
                   <div className="mt-5 flex items-center justify-between gap-3">
                     <span className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
                       <span>Lihat detail tanggung jawab</span>
@@ -621,6 +700,11 @@ export default function App() {
                         <Github className="h-3.5 w-3.5" /> GitHub Repo
                       </a>
                     )}
+=======
+                  <div className="mt-5 inline-flex items-center gap-1 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+                    <span>Lihat detail tanggung jawab</span>
+                    <ExternalLink className="h-3.5 w-3.5" />
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
                   </div>
                 </article>
               ))}
@@ -793,7 +877,11 @@ export default function App() {
               Mari Berkolaborasi
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-sm text-slate-600 sm:text-base dark:text-slate-300">
+<<<<<<< HEAD
               Terbuka untuk peluang magang, kolaborasi proyek data, pengembangan aplikasi web full-stack, maupun diskusi seputar IT Business & Data Management.
+=======
+              Terbuka untuk peluang magang, kolaborasi proyek data, pengembangan aplikasi web, maupun diskusi seputar IT Business & Data Management.
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
             </p>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -886,6 +974,7 @@ export default function App() {
                 </span>
               ))}
             </div>
+<<<<<<< HEAD
 
             {selectedItem.repoUrl && (
               <div className="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
@@ -900,6 +989,8 @@ export default function App() {
                 </a>
               </div>
             )}
+=======
+>>>>>>> abba74e48b5c960c970cbaa6a701ac3cf35e2e41
           </div>
         </div>
       )}
